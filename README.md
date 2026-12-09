@@ -39,7 +39,7 @@ pip install -e ".[test]"
 pytest
 ```
 
-- Repositories are private for now.
+- The GitHub repo is private for now; the weights on Hugging Face are public.
 - For weights: run `huggingface-cli login` (or set `HF_TOKEN`), or download them to a folder and point `GOODSETTLER_MODEL` at it.
 
 ## Quickstart
