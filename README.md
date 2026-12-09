@@ -5,6 +5,13 @@ a peak rating of **1670 (Platinum I)** in ranked 4-player games on Colonist.io, 
 US and #1,559 globally. To our knowledge it is the strongest 4-player Catan AI that plays the full game, including
 player-to-player trading.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/rating-dark.svg">
+  <img src="docs/rating.svg" alt="Line chart of Good Settler's rating in ranked 4-player games on Colonist.io, rising from 1300 on 11 September 2026 to a peak of 1670 on 20 September 2026 (#53 in New York), with five circles marking model updates.">
+</picture>
+
+*Rated 4-player play on Colonist.io as our pipeline iterated; each mark is a model update.*
+
 This repository has everything needed to run it and to keep training it:
 
 - a fast C++ game engine (base game, 4 players, 10 victory points), built as a small native library;
@@ -78,7 +85,7 @@ the whole game.
 
 `rules=None` (the default) plays the raw policy. `rules="online"` adds a thin layer that removes some legal
 actions: at most two trade offers per turn, no repeated offers, no offers while an opponent is close to winning,
-only knights before the roll, and a fixed choice of trade partner. The rating above was earned with this layer on.
+only knights before the roll, and a fixed choice of trade partner. The peak rating above was reached with this layer on.
 See [docs/rules.md](docs/rules.md).
 
 ## Keep training
