@@ -12,8 +12,6 @@ player-to-player trading.
 
 *Rated 4-player play on Colonist.io as our pipeline iterated; each mark is a model update.*
 
-Over 62 rated games the released weights won 17 (27%; an even share at a 4-player table is 25%), with an average finishing position of 2.39.
-
 This repository has everything needed to run it and to keep training it:
 
 - a fast C++ game engine (base game, 4 players, 10 victory points), built as a small native library;
