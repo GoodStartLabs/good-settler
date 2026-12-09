@@ -1,0 +1,8 @@
+Good Settler
+Copyright 2026 Good Start Labs
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE). The model weights released with it
+are under the same license.
+
+The game engine in csrc/core/ and the board tables in src/goodsettler/topology.py are derived from fastCatan,
+Copyright (c) 2026 s1nbo, used under the MIT License (see csrc/core/LICENSE). Those files keep that notice.
