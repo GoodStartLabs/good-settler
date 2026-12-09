@@ -28,6 +28,6 @@
 <circle cx="288.6" cy="151.2" r="4.5" fill="#0d1117" stroke="#338ced" stroke-width="2"/>
 <circle cx="409.5" cy="130.3" r="4.5" fill="#0d1117" stroke="#338ced" stroke-width="2"/>
 <circle cx="620.5" cy="124.4" r="4.5" fill="#0d1117" stroke="#338ced" stroke-width="2"/>
-<circle cx="684.0" cy="46.9" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<circle cx="684.0" cy="46.9" r="4.5" fill="#338ced"/>
 <text x="696.0" y="51.9" font-size="14" font-weight="600" fill="#f0f6fc">Peak 1670 · #53 New York</text>
 </svg>

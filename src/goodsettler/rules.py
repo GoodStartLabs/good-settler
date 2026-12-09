@@ -58,7 +58,7 @@ class RuleSet:
 
 
 class OnlineRules(RuleSet):
-    """The rules layer of the rated online setup (see the module docstring)."""
+    """A partial port of the rated online setup's trade limits (see the module docstring)."""
 
     name = "online"
 

@@ -12,14 +12,14 @@ player-to-player trading.
 
 *Rated 4-player play on Colonist.io as our pipeline iterated; each mark is a model update.*
 
-Over 62 rated games the released weights won 17 (27%; an even share at a 4-player table is 25%), average placement 2.39.
+Over 62 rated games the released weights won 17 (27%; an even share at a 4-player table is 25%), with an average finishing position of 2.39.
 
 This repository has everything needed to run it and to keep training it:
 
 - a fast C++ game engine (base game, 4 players, 10 victory points), built as a small native library;
 - the observation and feature encoders;
 - the model (a 4.6M-parameter board transformer with a recurrent memory) and its loader;
-- an `Agent` API, with an optional rules layer that reproduces, in part, the trade limits used in rated play;
+- an `Agent` API, with an optional rules layer that reproduces part of the trade limits used in rated play;
 - a self-play script and a fine-tuning script.
 
 The weights are on Hugging Face: [`GoodStartLabs/good-settler`](https://huggingface.co/GoodStartLabs/good-settler).
