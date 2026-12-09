@@ -33,7 +33,8 @@ rather than free negotiation; a win is detected immediately rather than only on 
 agent = Agent.create(rules="online")
 ```
 
-Good Settler's rated online games were played with this layer on top of the raw policy. It removes legal actions;
+Good Settler's rated online games were played as the raw policy with trade limits that this layer reproduces in
+part; the rules that depend on the online client are not included. The layer removes legal actions;
 it never adds one. Without it (`rules=None`, the default) the agent plays the raw policy over all legal actions.
 
 | rule | effect on the engine's actions |

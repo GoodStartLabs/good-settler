@@ -4,8 +4,8 @@ The engine implements the game. A rules layer only removes legal actions; it nev
 rules layer can still only play legal moves. ``Agent(rules=...)`` accepts ``None`` (default, the raw policy),
 ``"online"`` or a ``RuleSet`` instance.
 
-``"online"`` is the setup under which Good Settler played its rated online games. It ports the game-logic rules
-of that setup to the engine's 286 actions:
+``"online"`` reproduces, in part, the setup under which Good Settler played its rated online games. It ports the
+game-logic rules of that setup to the engine's 286 actions:
 
 1. Offer limits (player-to-player trades the agent opens):
    - at most 2 offers per own turn;

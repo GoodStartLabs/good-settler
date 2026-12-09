@@ -12,12 +12,14 @@ player-to-player trading.
 
 *Rated 4-player play on Colonist.io as our pipeline iterated; each mark is a model update.*
 
+Over 62 rated games the released weights won 17 (27%; an even share at a 4-player table is 25%), average placement 2.39.
+
 This repository has everything needed to run it and to keep training it:
 
 - a fast C++ game engine (base game, 4 players, 10 victory points), built as a small native library;
 - the observation and feature encoders;
 - the model (a 4.6M-parameter board transformer with a recurrent memory) and its loader;
-- an `Agent` API, with an optional rules layer that reproduces the setup used in rated play;
+- an `Agent` API, with an optional rules layer that reproduces, in part, the trade limits used in rated play;
 - a self-play script and a fine-tuning script.
 
 The weights are on Hugging Face: [`GoodStartLabs/good-settler`](https://huggingface.co/GoodStartLabs/good-settler).
@@ -60,7 +62,7 @@ The same `Agent` can fill any number of seats. To mix players, give each seat it
 ```python
 from goodsettler import Agent, RandomPlayer, play_game
 
-gs = Agent.create(rules="online")      # the rated setup (see docs/rules.md)
+gs = Agent.create(rules="online")      # closest to the rated setup (see docs/rules.md)
 record = play_game([gs, RandomPlayer(1), RandomPlayer(2), RandomPlayer(3)], seed=0)
 print(record.winner, record.vp)
 ```
@@ -85,7 +87,7 @@ the whole game.
 
 `rules=None` (the default) plays the raw policy. `rules="online"` adds a thin layer that removes some legal
 actions: at most two trade offers per turn, no repeated offers, no offers while an opponent is close to winning,
-only knights before the roll, and a fixed choice of trade partner. The peak rating above was reached with this layer on.
+only knights before the roll, and a fixed choice of trade partner. The peak rating above was reached under trade limits that this layer reproduces in part.
 See [docs/rules.md](docs/rules.md).
 
 ## Keep training
